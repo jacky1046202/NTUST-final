@@ -132,6 +132,8 @@ Updated
 
 ```log
 # 請在此處貼上 git log 內容
+e89091f (HEAD -> main, origin/main) create modern_library
+1e82a31 first commit
 ```
 
 ### 4.2. GitHub Repository 連結(此小題7分)
@@ -140,6 +142,7 @@ Updated
 
 ```log
 # 請貼上你的 Repo 網址
+https://github.com/jacky1046202/B11208064-0527-Final/blob/main/NTUST-0527-Final-master/Answer.MD
 ```
 
 希望這兩份 Markdown 格式能幫你省下不少排版時間！祝你的考試順利舉行！
