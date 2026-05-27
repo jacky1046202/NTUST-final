@@ -1,0 +1,14 @@
+{
+    "978001": {
+        "title": "深入淺出Python",
+        "status": "available"
+    },
+    "978002": {
+        "title": "資料結構理論",
+        "status": "borrowed"
+    },
+    "978003": {
+        "title": "演算法實作",
+        "status": "available"
+    }
+}
